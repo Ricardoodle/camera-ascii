@@ -3,7 +3,7 @@ const canvas = document.getElementById('canvas');
 const asciiOutput = document.getElementById('ascii-output');
 const ctx = canvas.getContext('2d', { willReadFrequently: true });
 
-const DENSITY_MAP = "█▓▒░@#W$*!=+~-_. ";
+const DENSITY_MAP = "$@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\\|()1{}[]?-_+~<>i!lI;:,\\\"^`'. ";
 
 async function setupCamera() {
     try {
