@@ -16,6 +16,6 @@ body{
 #ascii-output{
     color: #ffffff;
     font-family: 'Courier New', Courier, monospace;
-    font-size: 8px;
-    line-height: 6px;
+    font-size: 10px;
+    line-height: 0.9px;
 }
